@@ -1,0 +1,6 @@
+{
+  "name": "Perfect 5 Clinic",
+  "description": "Modern, premium digital experience for Perfect 5 Dermatology and Aesthetic Clinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
